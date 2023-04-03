@@ -1,1 +1,1 @@
-Welcome to the dwl-bar wiki!
+[Home](https://github.com/MadcowOG/dwl-bar/wiki)
