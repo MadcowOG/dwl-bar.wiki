@@ -1,0 +1,1 @@
+Patches function largely the same as they do in the dwl wiki, just place them here alphabetically, thank you.
